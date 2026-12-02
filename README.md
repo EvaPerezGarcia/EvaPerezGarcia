@@ -109,8 +109,8 @@ I also design and develop web applications, building digital tools focused on pr
 <img src="https://img.shields.io/badge/DATA_AI_PROJECTS-263B53?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/EvaPerezGarcia/Apps">
-<img src="https://img.shields.io/badge/APPS-123B63?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/EvaPerezGarcia/Digital-Projects">
+<img src="https://img.shields.io/badge/DIGITAL_PROJECTS-123B63?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
